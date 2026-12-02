@@ -1,0 +1,6 @@
+{
+  "name": "Santa Rush - Christmas Street Racing 2026",
+  "description": "Open-world 3D Christmas street kart racing and gift delivery game where 8 Santas race a 1.5km festive neighborhood loop before Christmas morning.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
